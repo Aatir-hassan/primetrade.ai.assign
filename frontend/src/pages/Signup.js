@@ -1,119 +1,4 @@
 
-// import React, { useState } from "react";
-// import { useNavigate, Link } from "react-router-dom";
-// import API from "../api";
-
-// export default function Signup() {
-//   const [name, setName] = useState("");
-//   const [email, setEmail] = useState("");
-//   const [password, setPassword] = useState("");
-//   const [error, setError] = useState("");
-//   const nav = useNavigate();
-
-//   const submit = async (e) => {
-//     e.preventDefault();
-//     setError("");
-//     try {
-//       const { data } = await API.post("/auth/signup", {
-//         name,
-//         email,
-//         password,
-//       });
-//       localStorage.setItem("token", data.token);
-//       localStorage.setItem(
-//         "user",
-//         JSON.stringify({ name: data.name, email: data.email })
-//       );
-//       nav("/dashboard");
-//     } catch (err) {
-//       setError(err.response?.data?.message || "Signup failed");
-//     }
-//   };
-
-//   return (
-//     <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-indigo-100 via-white to-sky-100 p-4">
-//       <div className="w-full max-w-md bg-white shadow-2xl rounded-2xl p-8">
-//         {/* Header */}
-//         <h2 className="text-3xl font-bold text-center text-gray-800 mb-2">
-//           Create Account
-//         </h2>
-//         <p className="text-center text-gray-500 mb-6">
-//           Sign up to get started with your dashboard
-//         </p>
-
-//         {/* Error Message */}
-//         {error && (
-//           <div className="mb-4 p-3 text-sm text-red-700 bg-red-100 rounded-lg border border-red-200">
-//             {error}
-//           </div>
-//         )}
-
-//         {/* Form */}
-//         <form onSubmit={submit} className="space-y-5">
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Name
-//             </label>
-//             <input
-//               required
-//               value={name}
-//               onChange={(e) => setName(e.target.value)}
-//               placeholder="Your Name"
-//               className="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 focus:outline-none"
-//             />
-//           </div>
-
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Email
-//             </label>
-//             <input
-//               required
-//               value={email}
-//               onChange={(e) => setEmail(e.target.value)}
-//               placeholder="you@example.com"
-//               type="email"
-//               className="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 focus:outline-none"
-//             />
-//           </div>
-
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Password
-//             </label>
-//             <input
-//               required
-//               value={password}
-//               onChange={(e) => setPassword(e.target.value)}
-//               placeholder="••••••••"
-//               type="password"
-//               className="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-400 focus:outline-none"
-//             />
-//           </div>
-
-//           <button
-//             type="submit"
-//             className="w-full py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-200"
-//           >
-//             Create Account
-//           </button>
-//         </form>
-
-//         {/* Footer */}
-//         <p className="text-center text-gray-600 mt-6 text-sm">
-//           Already have an account?{" "}
-//           <Link
-//             to="/login"
-//             className="text-indigo-600 font-semibold hover:underline"
-//           >
-//             Log In
-//           </Link>
-//         </p>
-//       </div>
-//     </div>
-//   );
-// }
-
 
 // frontend/src/pages/Signup.js
 import React, { useState } from 'react';
@@ -166,7 +51,7 @@ function Signup() {
   };
 
   return (
-    <div className="max-w-md mx-auto my-10 p-8 bg-white shadow-xl rounded-xl">
+    <div className="max-w-2xl mx-auto my-40 p-8 bg-white shadow-xl rounded-xl">
       <h2 className="text-3xl font-bold text-center text-indigo-700 mb-6">Sign Up</h2>
       
       {message && (
