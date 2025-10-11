@@ -51,7 +51,7 @@ function Signup() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto my-40 p-8 bg-white shadow-xl rounded-xl">
+    <div className="max-w-sm mx-auto p-8 mb-8 bg-white shadow-xl rounded-xl">
       <h2 className="text-3xl font-bold text-center text-indigo-700 mb-6">Sign Up</h2>
       
       {message && (

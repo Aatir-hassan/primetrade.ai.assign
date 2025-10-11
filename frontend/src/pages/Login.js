@@ -30,7 +30,7 @@ export default function Login() {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-r ">
-      <div className="w-full max-w-2xl -mt-96 h-full max-h-150 bg-white shadow-xl rounded-2xl p-8">
+      <div className="w-full max-w-sm mx-auto  bg-white shadow-xl rounded-2xl p-8">
         {/* Header */}
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-2">
           Welcome Back
