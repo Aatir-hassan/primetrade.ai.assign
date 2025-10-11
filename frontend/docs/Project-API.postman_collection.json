@@ -1,0 +1,36 @@
+{
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/auth/signup"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login"
+    },
+    {
+      "method": "GET",
+      "path": "/profile"
+    },
+    {
+      "method": "PUT",
+      "path": "/profile"
+    },
+    {
+      "method": "POST",
+      "path": "/tasks"
+    },
+    {
+      "method": "GET",
+      "path": "/tasks"
+    },
+    {
+      "method": "PUT",
+      "path": "/tasks/:id"
+    },
+    {
+      "method": "DELETE",
+      "path": "/tasks/:id"
+    }
+  ]
+}
