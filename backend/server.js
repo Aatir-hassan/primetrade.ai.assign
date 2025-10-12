@@ -6,6 +6,7 @@ import authRoutes from "./routes/authRoutes.js";
 import taskRoutes from "./routes/taskRoutes.js";
 import protect from "./middleware/authMiddleware.js";
 
+
 dotenv.config();
 connectDB();
 
