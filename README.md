@@ -1,4 +1,4 @@
-# 🚀 Scalable Web App with Authentication & Dashboard
+
 
 This is my submission for the **Frontend Developer Intern Assignment**.  
 It is a **React + Tailwind** frontend integrated with a **Node.js/Express + MongoDB backend**, featuring **authentication, profile management, and full CRUD dashboard**.
